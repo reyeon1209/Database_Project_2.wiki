@@ -1,4 +1,4 @@
-* [Home](https://github.com/reyeon1209/Database_Project_2/wikiHome)
+* [Home](https://github.com/reyeon1209/Database_Project_2/wiki)
   * [요구사항 명세서](https://github.com/reyeon1209/Database_Project_2/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
   * [문서]()
     * [테이블 기술서](https://github.com/reyeon1209/Database_Project_2/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EA%B8%B0%EC%88%A0%EC%84%9C)
