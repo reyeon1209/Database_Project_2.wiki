@@ -1,6 +1,6 @@
 * [Home](https://github.com/reyeon1209/Database_Project_2/wiki)
   * [요구사항 명세서](https://github.com/reyeon1209/Database_Project_2/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
-  * [문서]()
+  * [문서](https://github.com/reyeon1209/Database_Project_2/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EA%B8%B0%EC%88%A0%EC%84%9C)
     * [테이블 기술서](https://github.com/reyeon1209/Database_Project_2/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EA%B8%B0%EC%88%A0%EC%84%9C)
     * [용어사전](https://github.com/reyeon1209/Database_Project_2/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
     * [도메인 기술서](https://github.com/reyeon1209/Database_Project_2/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B8%B0%EC%88%A0%EC%84%9C)
